@@ -1,14 +1,12 @@
-Header
+# Header
 * Open database connection
+* Bootstrap CSS
+* CSS
+* Title
 
-Body
+# Body
 * Check for login
-* Check
 
-
-
-
-
-
-Footer
+# Footer
+* This code was developed by Angelica Walker and Jocelyn Rivera for Pitts She Innovates Hackathon 1.21.17
 * Close database connection
