@@ -29,3 +29,9 @@ THEN I am redirected to replay the game/quiz
 GIVEN that the scientist is in my array (unlocked)
 WHEN I click on the scientist
 THEN I am redirected to the scientists card
+
+WHEN a scientist is unlocked
+THEN the users level goes up
+
+WHEN any page loads
+THEN the users level appears in the header
