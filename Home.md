@@ -16,6 +16,33 @@
 ** personal biography
 **achievements
 
+INSERT INTO jlr151.scientists
+(
+firstName,
+
+lastName,
+
+category,
+
+birthdate,
+
+card
+)
+
+VALUES
+(
+'Marie',
+
+'Curie',
+
+'Science',
+
+'1867-11-07',
+
+'1.jpg'
+
+)
+
 # Collection Table
 * userID
 * scientistID
